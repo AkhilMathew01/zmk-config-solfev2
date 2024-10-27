@@ -33,6 +33,8 @@
             label = "TAP_DANCE";
             #binding-cells = <0>;
             bindings = <&mo 2>, <&tog 2>;
+
+            tapping-term-ms = <50>;
         };
     };
 
