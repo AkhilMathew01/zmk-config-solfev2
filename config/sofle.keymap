@@ -15,9 +15,14 @@
 #define RAISE 2
 #define ADJUST 3
 
-&mt { tapping-term-ms = <300>; };
+flavor = "tap-preferred";
+         require-prior-idle-ms = <125>;
 
-/ {
+quick-tap-ms {
+    = <200>;};
+
+/
+
     // Activate ADJUST layer by pressing raise and lower
 
     conditional_layers {
