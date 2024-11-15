@@ -69,7 +69,7 @@
             //               | GUI | ALT  | CTRL | LOWER|  ENTER |  | SPACE | RAISE| CTRL  | ALT   | GUI  |
 
             bindings = <
-&kp GRAVE  &kp N1                &kp N2            &kp N3              &kp N4             &kp N5                                     &kp N6            &kp N7             &kp N8             &kp N9                 &kp N0                    &ext_power EP_TOG
+&kp GRAVE  &kp N1                &kp N2            &kp N3              &kp N4             &kp N5                                     &kp N6            &kp N7             &kp N8             &kp N9                 &kp N0                    &none
 &kp ESC    &kp Q                 &kp W             &kp E               &kp R              &kp T                                      &kp Y             &kp U              &kp I              &kp O                  &kp P                     &kp BSPC
 &kp TAB    &hold_tap LEFT_GUI A  &hold_tap LALT S  &hold_tap LSHIFT D  &hold_tap LCTRL F  &kp G                                      &kp H             &hold_tap RCTRL J  &hold_tap RSHFT K  &hold_tap RIGHT_ALT L  &hold_tap RIGHT_GUI SEMI  &kp SQT
 &kp LSHFT  &kp Z                 &kp X             &kp C               &kp V              &kp B             &kp C_MUTE    &none      &kp N             &kp M              &kp COMMA          &kp DOT                &kp FSLH                  &kp RSHFT
@@ -134,10 +134,10 @@
 
             display-name = "adjust";
             bindings = <
-&bt BT_CLR         &bt BT_SEL 0     &bt BT_SEL 1     &bt BT_SEL 2     &bt BT_SEL 3     &bt BT_SEL 4                               &none  &none  &none  &none  &none  &none
-&ext_power EP_TOG  &rgb_ug RGB_HUD  &rgb_ug RGB_HUI  &rgb_ug RGB_SAD  &rgb_ug RGB_SAI  &rgb_ug RGB_EFF                            &none  &none  &none  &none  &none  &none
-&none              &rgb_ug RGB_BRD  &rgb_ug RGB_BRI  &none            &none            &none                                      &none  &none  &none  &none  &none  &none
-&none              &none            &none            &none            &none            &none            &rgb_ug RGB_TOG    &none  &none  &none  &none  &none  &none  &none
+&bt BT_CLR         &bt BT_SEL 0     &bt BT_SEL 1     &bt BT_SEL 2     &bt BT_SEL 3     &bt BT_SEL 4                               &none  &none  &none  &none  &ext_power EP_ON  &ext_power EP_OFF
+&ext_power EP_TOG  &rgb_ug RGB_HUD  &rgb_ug RGB_HUI  &rgb_ug RGB_SAD  &rgb_ug RGB_SAI  &rgb_ug RGB_EFF                            &none  &none  &none  &none  &none             &none
+&none              &rgb_ug RGB_BRD  &rgb_ug RGB_BRI  &none            &none            &none                                      &none  &none  &none  &none  &none             &none
+&none              &none            &none            &none            &none            &none            &rgb_ug RGB_TOG    &none  &none  &none  &none  &none  &none             &none
                                     &none            &none            &none            &none            &none              &none  &none  &none  &none  &none
             >;
         };
