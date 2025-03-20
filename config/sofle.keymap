@@ -59,7 +59,7 @@
         tmux: tmux {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp LCTRL &kp A>;
+            bindings = <&kp LC(A)>;
             label = "TMUX";
         };
     };
