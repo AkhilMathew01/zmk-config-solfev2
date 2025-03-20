@@ -55,6 +55,15 @@
         };
     };
 
+    macros {
+        tmux: tmux {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&kp LCTRL &kp A>;
+            label = "TMUX";
+        };
+    };
+
     keymap {
         compatible = "zmk,keymap";
 
@@ -93,11 +102,11 @@
             //               |     |      |      |      |        |  |       |      |       |       |      |
 
             bindings = <
-&trans     &kp NUMBER_1  &kp NUMBER_2          &kp NUMBER_3           &kp NUMBER_6      &kp N5                               &kp NUMBER_6  &kp N7         &kp N8     &kp N9         &kp N0  &trans
-&kp GRAVE  &kp EXCL      &kp AT                &kp HASH               &kp DOLLAR        &kp PERCENT                          &kp CARET     &kp AMPERSAND  &kp ASTRK  &trans         &trans  &trans
-&trans     &kp UNDER     &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp LEFT_BRACKET  &kp RIGHT_BRACKET                    &kp PIPE      &kp COLON      &kp SEMI   &kp BACKSLASH  &trans  &trans
-&trans     &kp EQUAL     &kp MINUS             &kp PLUS               &kp LBRC          &kp RBRC           &trans    &trans  &trans        &trans         &trans     &trans         &trans  &trans
-                         &trans                &trans                 &trans            &trans             &trans    &trans  &trans        &trans         &trans     &trans
+&trans     &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3      &kp NUMBER_6       &kp N5                           &kp NUMBER_6  &kp N7                &kp N8                 &kp N9  &kp N0  &trans
+&kp GRAVE  &kp EXCL      &kp AT        &kp HASH          &kp DOLLAR         &kp PERCENT                      &kp CARET     &kp AMPERSAND         &kp ASTRK              &trans  &trans  &trans
+&trans     &kp UNDER     &tmux         &kp LEFT_BRACKET  &kp RIGHT_BRACKET  &kp BACKSLASH                    &kp PIPE      &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &trans  &trans  &trans
+&trans     &kp EQUAL     &kp MINUS     &kp PLUS          &kp LBRC           &kp RBRC       &trans    &trans  &trans        &trans                &trans                 &trans  &trans  &trans
+                         &trans        &trans            &trans             &trans         &trans    &trans  &trans        &trans                &trans                 &trans
             >;
 
             sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN &inc_dec_kp PG_UP PG_DN>;
